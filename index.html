@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marksheet</title>
+</head>
+<body>
+    <h1 style="text-align: center; color: blue;">Students Marks</h1>
+
+    <script>
+        const marksheet = (name, clas, maths, eng, urdu, computer) => {
+            let totalmarks = 400;
+            let obtmarks = maths + eng + urdu + computer;
+            let percentage = (obtmarks / totalmarks) * 100;
+
+            if (percentage >= 90 && percentage <= 100) {
+                console.log(`${name} of class ${clas} is passed with ${obtmarks} marks and with percentage ${percentage.toFixed(2)}% and with grade A+`);
+            } else if (percentage >= 80 && percentage < 90) {
+                console.log(`${name} of class ${clas} is passed with ${obtmarks} marks and with percentage ${percentage.toFixed(2)}% and with grade A`);
+            } else if (percentage >= 70 && percentage < 80) {
+                console.log(`${name} of class ${clas} is passed with ${obtmarks} marks and with percentage ${percentage.toFixed(2)}% and with grade B`);
+            } else if (percentage >= 60 && percentage < 70) {
+                console.log(`${name} of class ${clas} is passed with ${obtmarks} marks and with percentage ${percentage.toFixed(2)}% and with grade C`);
+            } else if (percentage >= 50 && percentage < 60) {
+                console.log(`${name} of class ${clas} is passed with ${obtmarks} marks and with percentage ${percentage.toFixed(2)}% and with grade D`);
+            } else {
+                console.log(`${name} of class ${clas} has failed with ${obtmarks} marks and with percentage ${percentage.toFixed(2)}% and with grade F`);
+            }
+        };
+
+        
+        marksheet('Ali', '12th', 20, 40, 60, 80);
+        marksheet('Sarah', '12th', 90, 80, 60, 70);
+        marksheet('Esha', '21st', 90, 60, 50, 70);
+        marksheet('Ali', '12th', 50, 80, 20, 60);
+        marksheet('Ahmed', '12th', 90, 80, 90, 28);
+    </script>
+</body>
+</html>
